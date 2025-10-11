@@ -25,6 +25,19 @@ export interface SimpleGenerate {
 	text: string;
 }
 
+export interface KnowledgeInfoVo {
+	id: string;
+	kname: string;
+	description: string;
+	retrieveLimit: number;
+	textBlockSize: number;
+	vectorModelName: string;
+	embeddingModelName: string;
+	overlapChar?: number;
+	createTime?: string;
+	updateTime?: string;
+}
+
 export function getKnowledge(pageNum: number, pageSize: number) {
 	return request({
 		url: "/knowledge/list",

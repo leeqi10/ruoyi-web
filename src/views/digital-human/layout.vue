@@ -13,7 +13,7 @@ const appStore = useAppStore()
 const chatStore = useChatStore()
 const authStore = useAuthStore()
 
-router.replace({ name: 'DigitalHuman', params: { uuid: chatStore.active } })
+router.replace({ name: 'digital-human', params: { uuid: chatStore.active } })
 homeStore.setMyData({local:'digital-human'});
 const { isMobile } = useBasicLayout()
 

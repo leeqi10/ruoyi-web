@@ -8,6 +8,7 @@ import lumalayout from '@/views/luma/layout.vue'
 import pptlayout from '@/views/ppt/layout.vue'
 import musiclayout from '@/views/suno/layout.vue'
 import knowledgelayout from '@/views/knowledge/layout.vue'
+import digitallayout from '@/views/digital-human/layout.vue'
 
 const routes: RouteRecordRaw[] = [
   {
@@ -91,6 +92,35 @@ const routes: RouteRecordRaw[] = [
 				path: "/music/:uuid?",
 				name: "music",
 				component: () => import('@/views/suno/music.vue'),
+			},
+		],
+	},
+
+	{
+		path: "/digital-human",
+		name: "DigitalHuman",
+		component: digitallayout,
+		redirect: "/digital-human/index",
+		children: [
+			{
+				path: "index",
+				name: "digital-human",
+				component: () => import('@/views/digital-human/index.vue'),
+			},
+			{
+				path: "detail/:id",
+				name: "digital-human-detail",
+				component: () => import('@/views/digital-human/detail.vue'),
+			},
+			{
+				path: "chat/:id",
+				name: "digital-human-chat",
+				component: () => import('@/views/digital-human/chat.vue'),
+			},
+			{
+				path: "call/:id",
+				name: "digital-human-call",
+				component: () => import('@/views/digital-human/call.vue'),
 			},
 		],
 	},

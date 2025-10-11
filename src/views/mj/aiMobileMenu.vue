@@ -50,6 +50,11 @@ watch(()=>homeStore.myData.act, (n:string)=>{
       <div class="flex items-center justify-center flex-col " @click="homeStore.setMyData({act:'gallery'})" >
         <SvgIcon icon="material-symbols:imagesmode-outline" class="text-3xl"></SvgIcon>
         <div class="text-[13px]">{{$t('mjtab.gallery')}}</div>
+      </div>
+
+      <div class="flex items-center justify-center flex-col " @click="router.push('/digital-human')" :class="[goHome=='digital-human' ? 'active' : '']" >
+        <SvgIcon icon="mdi:robot" class="text-3xl"></SvgIcon>
+        <div class="text-[13px]">数字人</div>
       </div> 
   </div>
 

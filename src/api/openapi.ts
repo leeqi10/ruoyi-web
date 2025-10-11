@@ -197,7 +197,7 @@ interface subModelType{
     hasAttachment?: boolean
     autoSelectModel?: boolean
 }
-function getHeaderAuthorization(){
+export function getHeaderAuthorization(){
     // if(!gptServerStore.myData.OPENAI_API_KEY){
     //     const authStore = useAuthStore()
     //     if( authStore.token ) return { 'x-ptoken':  authStore.token };

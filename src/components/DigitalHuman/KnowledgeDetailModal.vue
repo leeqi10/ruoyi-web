@@ -22,7 +22,7 @@ import {
   Settings as SettingsIcon
 } from '@vicons/ionicons5'
 import { 
-  getKnowledgeById,
+  getKnowledgeDetail,
   type KnowledgeInfoVo 
 } from '@/api/knowledge'
 
@@ -58,7 +58,7 @@ const loadKnowledgeDetails = async () => {
     
     const promises = props.knowledgeIds.map(id => {
       console.log('请求知识库ID:', id)
-      return getKnowledgeById(id).catch(error => {
+      return getKnowledgeDetail(id.toString()).catch(error => {
         console.error(`加载知识库 ${id} 失败:`, error)
         return null
       })
